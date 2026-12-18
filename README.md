@@ -29,7 +29,7 @@ I’m particularly interested in **Competitive Programming** and **Software Deve
 - ⚡ **My playground:** Turning complex algorithms into efficient solutions and making servers handle more than they signed up for.
 - 🏆 **Achievements:** ICPC Asia West Regionalist | CodeChef Global Rank 203 | 3★ CodeChef.
 - 💬 **Ask me about:** C++, DSA, Backend Engineering, WebRTC, Redis, and System Design.
-- 📫 **Reach me:** [aftab3ne@gmail.com](mailto:aftab3ne@gmail.com)
+- 📫 **Reach me:** [aftabhussain.dev](https://aftabhussain.dev/)
 
 </td>
 <td width="40%" align="center" valign="middle">
